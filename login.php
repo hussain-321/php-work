@@ -14,7 +14,7 @@
 
                 <form action="code.php" method="post">
 
-                    <input type="text" placeholder="Enter your username" class="form-control mt-3" name="name" required>
+                    <input type="text" placeholder="Enter your email" class="form-control mt-3" name="email" required>
                      
                     <input type="password" placeholder="Enter your password" class="form-control mt-3" name="pass" required> 
 

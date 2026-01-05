@@ -1,5 +1,5 @@
 <?php
-$connection = mysqli_connect("localhost", "root","","phpform");
+$connection = mysqli_connect("localhost", "root","","panal");
 
 
 
@@ -52,10 +52,36 @@ if($image_size <= 5000000){
 
 
 
+
+ 
+
 //  echo  "<pre>";
 //  echo print_r($_FILES['file']);
 // echo "</pre>";
 }
 
+// login
+
+if(isset($_POST['login '])){
+    $email = $_POST['email'];
+    $pass = $_POST['pass'];
+
+
+    $query = mysqli_query($connection, "SELECT * FROM register WHERE Email = '$email' AND Password = '$pass'")  
+
+
+    if(mysqli_num_rows($query) == 1){
+        
+    }
+
+}
+// category
+
+if(isset($_POST['add-cat'])){
+
+
+
+    
+}
 
 ?>
